@@ -1,0 +1,12 @@
+Flask==2.3.3
+flask-cors==3.0.10
+flask-socketio
+eventlet
+Werkzeug
+python-dotenv
+sendgrid
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+pennylane
